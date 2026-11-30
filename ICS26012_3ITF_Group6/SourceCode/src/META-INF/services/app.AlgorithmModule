@@ -1,0 +1,4 @@
+fcfs.FcfsModule
+sjf.SjfModule
+sstf.SstfModule
+clook.ClookModule
